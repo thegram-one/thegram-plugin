@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.2.0 — 2026-11-29
+
+- The plugin carries only the connector. The `thegram-cloud` skill comes from the Thegram MCP server (MCP Skills extension) as `thegram:thegram-cloud`, so Claude sees one copy that follows the server. That skill now closes the goals, requirements and risks its work resolves, with linked evidence, and reports what stays open. Hosts without server skills (Claude Desktop, `claude -p`, the Agent SDK) use the server's instructions and tool schemas. Connector configuration and permissions are unchanged.
+
 ## 5.1.0 — 2026-11-18
 
 - Use server-advertised authoring guides when available, without requiring them for notes or on older four-tool servers. Connector configuration and permissions are unchanged.
