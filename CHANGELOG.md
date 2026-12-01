@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.10.0 — 2026-12-01
+
+- Released together with the Codex/ChatGPT and API-key plugins, whose skill now names the room rules. The connector is unchanged: the skill, `ROOMS.md` included, still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
+
 ## 5.9.0 — 2026-12-01
 
 - Released at the same version as the Codex/ChatGPT and API-key plugins, which had moved ahead of it (5.7.0, 5.8.0). Nothing in the connector changed: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
