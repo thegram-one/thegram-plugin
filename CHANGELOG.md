@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.11.0 — 2026-12-01
+
+- Released together with the Codex/ChatGPT and API-key plugins, whose skill now says when an agent mentions a person and that unconfirmed work does not stop it. The connector is unchanged: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
+
 ## 5.10.0 — 2026-12-01
 
 - Released together with the Codex/ChatGPT and API-key plugins, whose skill now names the room rules. The connector is unchanged: the skill, `ROOMS.md` included, still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
