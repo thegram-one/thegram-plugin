@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.0 — 2026-12-06
+
+- Released together with the Codex/ChatGPT and API-key plugins, whose skill now says a task is the ticket people and agents share (ask a person by giving them a task, hear their answer in the room, `where owner = me`, steps `part-of` a task). The connector is unchanged: the skill still comes from the Thegram MCP server, which serves the same text once the server release is deployed. Connector configuration and permissions are unchanged.
+
 ## 5.12.0 — 2026-12-04
 
 - Released together with the Codex/ChatGPT and API-key plugins. The API-key plugin's README now says that the services connected once under Settings > Connect services are read by every API key (through `vault_connect`, which only API-key connections are listed) and by Thegram AI. The connector is unchanged: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
