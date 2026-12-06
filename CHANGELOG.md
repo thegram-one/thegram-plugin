@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.14.2 — 2026-12-07
+
+- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The skill the server sends now tells agents to make a task only when someone must own and close it alone and to read the body guide before the first write, and the server draws decisions, risks and other sentence kinds as cards, lists every record by type in the side panel instead of a record list under the page, and answers `W_LOG_IN_BODY` when a text reads as a log (thegram-vault PRs 786, 788, 790, 792). Connector configuration and permissions are unchanged.
+
 ## 5.14.1 — 2026-12-06
 
 - Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged; the server's instructions now tell an agent to read `WORK.md` before task work, and `WORK.md` names the path to pass as `skill`. Connector configuration and permissions are unchanged.
