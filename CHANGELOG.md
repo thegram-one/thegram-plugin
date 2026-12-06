@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.14.1 — 2026-12-06
+
+- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged; the server's instructions now tell an agent to read `WORK.md` before task work, and `WORK.md` names the path to pass as `skill`. Connector configuration and permissions are unchanged.
+
 ## 5.14.0 — 2026-12-06
 
 - Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged; the skill comes from the Thegram MCP server, which sends `WORK.md` (the task work loop), a shorter `SKILL.md` and a smaller `ROOMS.md` once thegram-vault PR 784 is deployed. 5.13.0 was merged without a tag; this release includes it. Connector configuration and permissions are unchanged.
