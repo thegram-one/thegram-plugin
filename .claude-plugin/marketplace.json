@@ -8,7 +8,7 @@
 		{
 			"name": "thegram-cloud",
 			"source": "./",
-			"version": "5.14.0",
+			"version": "5.14.1",
 			"description": "Query, read and cite company knowledge in Thegram through four tools and save typed records with history when you ask, over https://vault.thegram.one/mcp. The server sends the Thegram skill. No Mac or desktop app required."
 		}
 	]
