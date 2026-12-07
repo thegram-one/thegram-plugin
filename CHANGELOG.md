@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.15.0 — 2026-12-07
+
+- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The server now lists an API key the same tools as an OAuth connection, without the fourteen `vault_file_*` tools, `vault_connect` and `vault_skill_write`, and the skill it sends tells agents to answer a question about an uploaded file from its content, by the file's name (thegram-vault PR 804). Connector configuration and permissions are unchanged.
+
 ## 5.14.2 — 2026-12-07
 
 - Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The skill the server sends now tells agents to make a task only when someone must own and close it alone and to read the body guide before the first write, and the server draws decisions, risks and other sentence kinds as cards, lists every record by type in the side panel instead of a record list under the page, and answers `W_LOG_IN_BODY` when a text reads as a log (thegram-vault PRs 786, 788, 790, 792). Connector configuration and permissions are unchanged.
