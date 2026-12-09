@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.16.0 — 2026-12-10
+
+- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. Asked to register your own to-do or appointment, an agent now files it with one `vault_add` note call (`type` task or event): a task you own that tells nobody and waits for no approval, or an event at its time, shown in your Thegram home and schedule. Before, such a request became a plain note or was refused, because the guide and the skill still named an Inbox capability no agent is listed. A write's answer names who was told of a task given to them and a note's answer the vault that took it, and an empty vault reads as an empty folder (thegram-vault PRs 822, 823, 824). Connector configuration and permissions are unchanged.
+
 ## 5.15.0 — 2026-12-07
 
 - Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The server now lists an API key the same tools as an OAuth connection, without the fourteen `vault_file_*` tools, `vault_connect` and `vault_skill_write`, and the skill it sends tells agents to answer a question about an uploaded file from its content, by the file's name (thegram-vault PR 804). Connector configuration and permissions are unchanged.
