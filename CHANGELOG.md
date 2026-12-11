@@ -1,52 +1,16 @@
 # Changelog
 
+## 5.16.2 — 2026-12-11
+
+- Claude plugin only; the Codex/ChatGPT, API-key and Gemini plugins stay at 5.16.0. The bundled `thegram-cloud` skill is a short routing skill again, without the task work loop and room guides that 5.16.1 restored, which the Claude directory does not list. The README no longer describes skills the server sends, and `NOTICE` names no image files. Connector configuration and permissions are unchanged.
+
 ## 5.16.1 — 2026-12-11
 
-- Claude plugin only; the Codex/ChatGPT, API-key and Gemini plugins stay at 5.16.0. Every version since 5.2.0 was refused by the Claude directory's automated review ("Not accepted by the automated review"), while 5.1.0 and earlier passed. 5.2.0 had removed the bundled skill, so this release puts the `thegram-cloud` skill back (`SKILL.md`, `WORK.md`, `ROOMS.md`, byte-identical to thegram-vault `rust/vaultd/crates/mcp/src/skills/thegram-cloud` on main at 2026-12-11) and drops the "connector only, the skill comes from the server" wording from the README. It also moves the icon to `.claude-plugin/icon.png`, removes the unused dark logo, and takes the image file names out of `NOTICE`, which the directory flagged as image files the plugin's text refers to (`UNREAD_ASSET_REFERENCED`, `ICON_PLACED_ELSEWHERE`). The marketplace description now says five tools. Connector configuration and permissions are unchanged.
+- Claude plugin only. Put the `thegram-cloud` skill back after 5.2.0 removed it, moved the icon into the `.claude-plugin` folder, removed the unused dark logo, and said five tools in the marketplace description. Superseded by 5.16.2.
 
-## 5.16.0 — 2026-12-10
+## 5.2.0 to 5.16.0 — 2026-11-29 to 2026-12-10
 
-- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. Asked to register your own to-do or appointment, an agent now files it with one `vault_add` note call (`type` task or event): a task you own that tells nobody and waits for no approval, or an event at its time, shown in your Thegram home and schedule. Before, such a request became a plain note or was refused, because the guide and the skill still named an Inbox capability no agent is listed. A write's answer names who was told of a task given to them and a note's answer the vault that took it, and an empty vault reads as an empty folder (thegram-vault PRs 822, 823, 824). Connector configuration and permissions are unchanged.
-
-## 5.15.0 — 2026-12-07
-
-- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The server now lists an API key the same tools as an OAuth connection, without the fourteen `vault_file_*` tools, `vault_connect` and `vault_skill_write`, and the skill it sends tells agents to answer a question about an uploaded file from its content, by the file's name (thegram-vault PR 804). Connector configuration and permissions are unchanged.
-
-## 5.14.2 — 2026-12-07
-
-- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. The skill the server sends now tells agents to make a task only when someone must own and close it alone and to read the body guide before the first write, and the server draws decisions, risks and other sentence kinds as cards, lists every record by type in the side panel instead of a record list under the page, and answers `W_LOG_IN_BODY` when a text reads as a log (thegram-vault PRs 786, 788, 790, 792). Connector configuration and permissions are unchanged.
-
-## 5.14.1 — 2026-12-06
-
-- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged; the server's instructions now tell an agent to read `WORK.md` before task work, and `WORK.md` names the path to pass as `skill`. Connector configuration and permissions are unchanged.
-
-## 5.14.0 — 2026-12-06
-
-- Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged; the skill comes from the Thegram MCP server, which sends `WORK.md` (the task work loop), a shorter `SKILL.md` and a smaller `ROOMS.md` once thegram-vault PR 784 is deployed. 5.13.0 was merged without a tag; this release includes it. Connector configuration and permissions are unchanged.
-
-## 5.13.0 — 2026-12-06
-
-- Released together with the Codex/ChatGPT and API-key plugins, whose skill now says a task is the ticket people and agents share (ask a person by giving them a task, hear their answer in the room, `where owner = me`, steps `part-of` a task). The connector is unchanged: the skill still comes from the Thegram MCP server, which serves the same text once the server release is deployed. Connector configuration and permissions are unchanged.
-
-## 5.12.0 — 2026-12-04
-
-- Released together with the Codex/ChatGPT and API-key plugins. The API-key plugin's README now says that the services connected once under Settings > Connect services are read by every API key (through `vault_connect`, which only API-key connections are listed) and by Thegram AI. The connector is unchanged: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
-
-## 5.11.0 — 2026-12-01
-
-- Released together with the Codex/ChatGPT and API-key plugins, whose skill now says when an agent mentions a person and that unconfirmed work does not stop it. The connector is unchanged: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
-
-## 5.10.0 — 2026-12-01
-
-- Released together with the Codex/ChatGPT and API-key plugins, whose skill now names the room rules. The connector is unchanged: the skill, `ROOMS.md` included, still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
-
-## 5.9.0 — 2026-12-01
-
-- Released at the same version as the Codex/ChatGPT and API-key plugins, which had moved ahead of it (5.7.0, 5.8.0). Nothing in the connector changed: the skill still comes from the Thegram MCP server. Connector configuration and permissions are unchanged.
-
-## 5.2.0 — 2026-11-29
-
-- The plugin carries only the connector. The `thegram-cloud` skill comes from the Thegram MCP server (MCP Skills extension) as `thegram:thegram-cloud`, so Claude sees one copy that follows the server. That skill now closes the goals, requirements and risks its work resolves, with linked evidence, and reports what stays open. Hosts without server skills (Claude Desktop, `claude -p`, the Agent SDK) use the server's instructions and tool schemas. Connector configuration and permissions are unchanged.
+- Released at the same version as the Codex/ChatGPT, API-key and Gemini plugins. The MCP endpoint, the connector configuration and the permissions did not change; the notes for each release are kept in the changelogs of those plugins. From 5.2.0 to 5.16.0 this plugin carried no skill; 5.16.2 carries one again.
 
 ## 5.1.0 — 2026-11-18
 

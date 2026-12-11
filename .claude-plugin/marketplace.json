@@ -8,8 +8,8 @@
 		{
 			"name": "thegram-cloud",
 			"source": "./",
-			"version": "5.16.1",
-			"description": "Query, read and cite company knowledge in Thegram through five tools and save typed records with history when you ask, over https://vault.thegram.one/mcp. The bundled skill routes each request and carries the task work loop. No Mac or desktop app required."
+			"version": "5.16.2",
+			"description": "Query, read and cite company knowledge in Thegram through five tools and save typed records with history when you ask, over https://vault.thegram.one/mcp. The bundled skill routes each request to the right tool. No Mac or desktop app required."
 		}
 	]
 }
