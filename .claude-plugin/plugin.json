@@ -1,14 +1,14 @@
 {
   "name": "thegram-cloud",
   "displayName": "Thegram",
-  "version": "5.16.0",
+  "version": "5.16.1",
   "description": "Give Claude your company's knowledge base. Query, read and cite linked goals, decisions, requirements, evidence and sources in Thegram vaults and shared GramHub vaults, with every change kept as history. Claude saves typed records only when you ask.",
   "author": {
     "name": "Roy Kim"
   },
   "homepage": "https://thegram.one",
   "repository": "https://github.com/thegram-one/thegram-plugin",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.thegram.one",
   "supportUrl": "https://github.com/thegram-one/thegram-plugin/issues",
   "privacyPolicyUrl": "https://vault.thegram.one/legal/privacy",

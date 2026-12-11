@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.16.1 — 2026-12-11
+
+- Claude plugin only; the Codex/ChatGPT, API-key and Gemini plugins stay at 5.16.0. Every version since 5.2.0 was refused by the Claude directory's automated review ("Not accepted by the automated review"), while 5.1.0 and earlier passed. 5.2.0 had removed the bundled skill, so this release puts the `thegram-cloud` skill back (`SKILL.md`, `WORK.md`, `ROOMS.md`, byte-identical to thegram-vault `rust/vaultd/crates/mcp/src/skills/thegram-cloud` on main at 2026-12-11) and drops the "connector only, the skill comes from the server" wording from the README. It also moves the icon to `.claude-plugin/icon.png`, removes the unused dark logo, and takes the image file names out of `NOTICE`, which the directory flagged as image files the plugin's text refers to (`UNREAD_ASSET_REFERENCED`, `ICON_PLACED_ELSEWHERE`). The marketplace description now says five tools. Connector configuration and permissions are unchanged.
+
 ## 5.16.0 — 2026-12-10
 
 - Released together with the Codex/ChatGPT, API-key and Gemini plugins. The connector is unchanged. Asked to register your own to-do or appointment, an agent now files it with one `vault_add` note call (`type` task or event): a task you own that tells nobody and waits for no approval, or an event at its time, shown in your Thegram home and schedule. Before, such a request became a plain note or was refused, because the guide and the skill still named an Inbox capability no agent is listed. A write's answer names who was told of a task given to them and a note's answer the vault that took it, and an empty vault reads as an empty folder (thegram-vault PRs 822, 823, 824). Connector configuration and permissions are unchanged.
