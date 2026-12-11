@@ -1,8 +1,8 @@
 # Thegram Cloud for Claude
 
-Thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people, Thegram AI and Claude read as one record, with every change kept as history. This plugin adds the Thegram remote MCP connector. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. The connected server sends Claude its tools, its instructions and the `thegram-cloud` skill, so Claude looks up what you told it earlier before it acts, cites the records it relied on, and writes only what you ask it to save.
+Thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people, Thegram AI and Claude read as one record, with every change kept as history. This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. The skill looks up what you told it earlier before it acts, cites the records it relied on, and writes only what you ask it to save.
 
-Version 5.16.0 carries only the connector. The `thegram-cloud` skill now comes from the Thegram MCP server (MCP Skills extension) and appears as `thegram:thegram-cloud` in claude.ai and in Claude Code 2.1.331 or later signed in with a Claude account, so it stays in step with the server and never shows twice; it now carries the task work loop (`WORK.md`). Hosts that do not load server skills (Claude Desktop, `claude -p`, the Agent SDK) use the server's instructions and tool schemas. The MCP tools and existing connection settings are unchanged; no additional access or sign-in is required. Since 5.16.0 the server registers your own to-do or appointment when you ask ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
+Version 5.16.1 bundles the `thegram-cloud` skill again: `SKILL.md` routes each request to the connected server's tools, `WORK.md` is the task work loop and `ROOMS.md` covers long sessions and handovers. The skill is a copy of the text the Thegram server sends, pinned in this repository at each release; where a host also loads the server's own skill (`thegram:thegram-cloud`, in claude.ai and in Claude Code 2.1.331 or later signed in with a Claude account) the two carry the same rules. The MCP tools and existing connection settings are unchanged; no additional access or sign-in is required. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
 
 ## Add and connect
 
@@ -14,7 +14,7 @@ In Claude Code, this repository is also a marketplace:
 /plugin install thegram-cloud --marketplace thegram-one/thegram-plugin
 ```
 
-The plugin keeps the identifier `thegram-cloud`. The skill that earlier versions shipped as `/thegram-cloud:thegram-cloud` is the server's `thegram:thegram-cloud`; describe your task normally to let Claude select it. The plugin uses only remote MCP and OAuth, so it does not need a running Thegram desktop app or a local server.
+The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Describe your task normally to let Claude select it instead. The plugin uses only remote MCP and OAuth, so it does not need a running Thegram desktop app or a local server.
 
 ## Storage and access
 
@@ -28,7 +28,7 @@ Each agent has its own access scope. Connecting Drive or owning another vault do
 
 MCP requests go to `https://vault.thegram.one/mcp`. Requests can contain your search words and query conditions, selected document and record identifiers, and the content and source references you explicitly authorize Claude to save. The server returns only the Thegram vault or separately connected Drive destinations allowed by your current connection. Access does not authorize copying unrelated conversations or connected-app data into Thegram.
 
-Retrieval and drafts stay read-only. Writes require your authorization and stay within the established purpose and destination. A save is reported with the ref and the sync state the server returned, and a queued write is not reported as saved. This repository holds only the plugin files: the manifest, the MCP configuration, two images, the license and this documentation. It includes no skill, local executable, script, lifecycle hook, automatic package installation or embedded credential.
+Retrieval and drafts stay read-only. Writes require your authorization and stay within the established purpose and destination. A save is reported with the ref and the sync state the server returned, and a queued write is not reported as saved. This repository holds only the plugin files: the manifest, the MCP configuration, one skill with two reference files, the icon, the license and this documentation. It includes no local executable, script, lifecycle hook, automatic package installation or embedded credential.
 
 ## Other hosts
 
