@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.17.0 — 2026-12-16
+
+- Released at the same version as the Codex/ChatGPT, API-key and Gemini plugins. The connector, its configuration and its permissions are unchanged. The server lists a sixth tool, `vault_curate` settles what a write may have made doubtful; in a vault where curation is off it answers `done` with reason `off` and changes nothing; the marketplace description says six tools. The bundled routing skill is unchanged. 5.16.1 and 5.16.2 were not published as a ZIP; `thegram-claude.zip` carries them (the routing skill, the icon in the `.claude-plugin` folder, no dark logo) for the first time.
+
 ## 5.16.2 — 2026-12-11
 
 - Claude plugin only; the Codex/ChatGPT, API-key and Gemini plugins stay at 5.16.0. The bundled `thegram-cloud` skill is a short routing skill again, without the task work loop and room guides that 5.16.1 restored, which the Claude directory does not list. The README no longer describes skills the server sends, and `NOTICE` names no image files. Connector configuration and permissions are unchanged.
