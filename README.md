@@ -1,12 +1,12 @@
-# Thegram Cloud for Claude
+# thegram Cloud for Claude
 
-Thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people, Thegram AI and Claude read as one record, with every change kept as history. This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. The skill looks up what you told it earlier before it acts, cites the records it relied on, and writes only what you ask it to save.
+thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people, thegram AI and Claude read as one record, with every change kept as history. This plugin pairs the thegram remote MCP connector with one skill. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. The skill looks up what you told it earlier before it acts, cites the records it relied on, and writes only what you ask it to save.
 
-Version 5.17.0 bundles one skill, `thegram-cloud`. It routes each request to the connected server's tools: find, count and cite stored facts, read an uploaded file by its content, and save notes, documents and records only when you ask. The existing connection settings are unchanged and no additional access or sign-in is required. The server lists a sixth tool, `vault_curate`, which settles records a write may have made doubtful; in a vault where curation is off it changes nothing. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
+Version 5.17.0 bundles one skill, `thegram-cloud`. It routes each request to the connected server's tools: find, count and cite stored facts, read an uploaded file by its content, and save notes, documents and records only when you ask. The existing connection settings are unchanged and no additional access or sign-in is required. The server lists a sixth tool, `vault_curate`, which settles records a write may have made doubtful; in a vault where curation is off it changes nothing. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your thegram home and schedule show it.
 
 ## Add and connect
 
-In claude.ai or the Claude desktop app, open **Customize > Plugins > Add > Upload plugin** and choose the plugin ZIP from https://thegram.one/download/latest/thegram-claude.zip. Open the plugin's **Connectors** tab, add the Thegram connector if needed, and connect it using your own Thegram account. Installing the plugin alone does not authorize access to your data. Your plan or organization policy may control whether you can add connectors.
+In claude.ai or the Claude desktop app, open **Customize > Plugins > Add > Upload plugin** and choose the plugin ZIP from https://thegram.one/download/latest/thegram-claude.zip. Open the plugin's **Connectors** tab, add the thegram connector if needed, and connect it using your own thegram account. Installing the plugin alone does not authorize access to your data. Your plan or organization policy may control whether you can add connectors.
 
 In Claude Code, this repository is also a marketplace:
 
@@ -14,7 +14,7 @@ In Claude Code, this repository is also a marketplace:
 /plugin install thegram-cloud --marketplace thegram-one/thegram-plugin
 ```
 
-The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Describe your task normally to let Claude select it instead. The plugin uses only remote MCP and OAuth, so it does not need a running Thegram desktop app or a local server.
+The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Describe your task normally to let Claude select it instead. The plugin uses only remote MCP and OAuth, so it does not need a running thegram desktop app or a local server.
 
 ## Storage and access
 
@@ -26,13 +26,13 @@ Each agent has its own access scope. Connecting Drive or owning another vault do
 
 ## Data and permissions
 
-MCP requests go to `https://vault.thegram.one/mcp`. Requests can contain your search words and query conditions, selected document and record identifiers, and the content and source references you explicitly authorize Claude to save. The server returns only the Thegram vault or separately connected Drive destinations allowed by your current connection. Access does not authorize copying unrelated conversations or connected-app data into Thegram.
+MCP requests go to `https://vault.thegram.one/mcp`. Requests can contain your search words and query conditions, selected document and record identifiers, and the content and source references you explicitly authorize Claude to save. The server returns only the thegram vault or separately connected Drive destinations allowed by your current connection. Access does not authorize copying unrelated conversations or connected-app data into thegram.
 
 Retrieval and drafts stay read-only. Writes require your authorization and stay within the established purpose and destination. A save is reported with the ref and the sync state the server returned, and a queued write is not reported as saved. This repository holds only the plugin files: the manifest, the MCP configuration, one skill, the icon, the license and this documentation. It includes no local executable, script, lifecycle hook, automatic package installation or embedded credential.
 
 ## Other hosts
 
-Thegram keeps one plugin repository per host, so each carries only what its host loads.
+thegram keeps one plugin repository per host, so each carries only what its host loads.
 
 - Codex and ChatGPT: https://github.com/thegram-one/thegram-plugin-codex
 - Coding agents and services that sign in with a scoped API key: https://github.com/thegram-one/thegram-plugin-api
@@ -49,4 +49,4 @@ The Claude directory reads this repository root through `.claude-plugin/plugin.j
 - Plugin format and upload: https://claude.com/docs/plugins/build
 - Directory submission: https://claude.com/docs/directory/publish
 
-License: [Apache-2.0](LICENSE). [NOTICE](NOTICE) reserves the Thegram name and logo; the Thegram service and apps are provided under their own [terms](https://vault.thegram.one/legal/terms).
+License: [Apache-2.0](LICENSE). [NOTICE](NOTICE) reserves the thegram name and logo; the thegram service and apps are provided under their own [terms](https://vault.thegram.one/legal/terms).
