@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README and marketplace description no longer mention Thegram AI, Drive mounts or a desktop app: those products are gone. No tool, skill or permission changes.
+
 ## 5.17.0 — 2026-12-16
 
 - Released at the same version as the Codex/ChatGPT, API-key and Gemini plugins. The connector, its configuration and its permissions are unchanged. The server lists a sixth tool, `vault_curate` settles what a write may have made doubtful; in a vault where curation is off it answers `done` with reason `off` and changes nothing; the marketplace description says six tools. The bundled routing skill is unchanged. 5.16.1 and 5.16.2 were not published as a ZIP; `thegram-claude.zip` carries them (the routing skill, the icon in the `.claude-plugin` folder, no dark logo) for the first time.
