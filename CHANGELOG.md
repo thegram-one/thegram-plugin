@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 5.18.0 — 2026-12-20
 
+- Released at the same version as the Codex/ChatGPT, API-key and Gemini plugins. The bundled routing skill follows the server's lighter save path: before the first document or records write it reads `@guide/write` once, in the same call as the document, in place of `@guide/types` and `@guide/body` (they hold the detail), and a write's receipt is what was stored, so it reads back only what a warning names or a partial write left. The connector, its configuration and its permissions are unchanged.
 - README and marketplace description no longer mention Thegram AI, Drive mounts or a desktop app: those products are gone. No tool, skill or permission changes.
 
 ## 5.17.0 — 2026-12-16
