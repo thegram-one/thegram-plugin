@@ -35,6 +35,7 @@ Retrieval and drafts stay read-only. Writes require your authorization and stay 
 Thegram keeps one plugin repository per host, so each carries only what its host loads.
 
 - Codex and ChatGPT: https://github.com/thegram-one/thegram-plugin-codex
+- Gemini, as a custom app with OAuth sign-in: https://github.com/thegram-one/thegram-plugin-gemini
 - Coding agents and services that sign in with a scoped API key: https://github.com/thegram-one/thegram-plugin-api
 
 ## Distribution
