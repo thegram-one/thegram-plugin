@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 5.18.1 — 2026-12-20
 
-- README lists Gemini among the other hosts: it connects as a custom app with OAuth sign-in (thegram-plugin-gemini). No plugin, skill or permission changes.
+- For the Claude directory policy (2F: no behavioral instructions pulled from an external source): the bundled skill no longer tells Claude to follow the server's instructions or to read guides from the server before writing. Its guidance is all in `SKILL.md`, including how to type each fact as a record, how to link records and the form of a page. It no longer looks facts up "before acting" on its own; it reads what the person asks about. The README says the same, points to **Settings > Connect AI** for access, and no longer lists the plugins for other hosts. The connector, its configuration and its permissions are unchanged.
 
 ## 5.18.0 — 2026-12-20
 
