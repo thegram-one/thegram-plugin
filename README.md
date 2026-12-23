@@ -8,11 +8,15 @@ Version 5.18.1 bundles one skill, `thegram-cloud`. It routes each request to the
 
 In claude.ai or the Claude desktop app, open **Customize > Plugins > Add > Upload plugin** and choose the plugin ZIP from https://thegram.one/download/latest/thegram-claude.zip. Open the plugin's **Connectors** tab, add the Thegram connector if needed, and connect it using your own Thegram account. Installing the plugin alone does not authorize access to your data. Your plan or organization policy may control whether you can add connectors.
 
-In Claude Code, this repository is also a marketplace:
+There is nothing to update later.
 
-```text
-/plugin install thegram-cloud --marketplace thegram-one/thegram-plugin
+Claude Code connects with the Thegram program, together with Codex, OMP, OpenCode, Pi and Hermes. The same command installs it and updates it:
+
+```sh
+brew update && brew install thegram-one/tap/thegram && thegram setup
 ```
+
+Without Homebrew: `npx -y thegram@latest`. Without either: `curl -fsSL https://ota.thegram.one/cli/install.sh | sh`. If you installed this plugin in Claude Code earlier, mark Claude Code in the list and the program replaces it. Details: https://docs.thegram.one/guides/local-setup/.
 
 The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Describe your task normally to let Claude select it instead. The plugin uses only remote MCP and OAuth, so it does not need a local app or server.
 
