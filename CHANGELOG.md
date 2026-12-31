@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.21.0 — 2026-12-31
+
+- Thegram has one tool now, `vault_drive`: the vaults as a drive, used with commands such as `ls`, `cat`, `search` and `cat > file`. The bundled skill routes each request to a command instead of the old tools. It also says how an uploaded Word, Excel or PDF file is changed as it is. No changes to plugin identity, endpoint, permissions or sign-in.
+
 ## 5.18.1 — 2026-12-20
 
 - For the Claude directory policy (2F: no behavioral instructions pulled from an external source): the bundled skill no longer tells Claude to follow the server's instructions or to read guides from the server before writing. Its guidance is all in `SKILL.md`, including how to type each fact as a record, how to link records and the form of a page. It no longer looks facts up "before acting" on its own; it reads what the person asks about. The README says the same, points to **Settings > Connect AI** for access, and no longer lists the plugins for other hosts. The connector, its configuration and its permissions are unchanged.
