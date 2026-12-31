@@ -2,7 +2,7 @@
 
 Thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people and Claude read as one record, with every change kept as history. This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. When you ask, the skill finds what you saved earlier, cites the records it relied on, and writes only what you ask it to save.
 
-Version 5.18.1 bundles one skill, `thegram-cloud`. It routes each request to the connector's tools: find, count and cite stored facts, read an uploaded file by its content, and save notes, documents and records only when you ask. The existing connection settings are unchanged and no additional access or sign-in is required. All of the skill's guidance is in its own `SKILL.md`, including how to type each fact as a record; it takes a write's receipt as what was stored. The server lists a sixth tool, `vault_curate`, which only puts back a change set of the server's own link repairs. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
+Version 5.21.0 bundles one skill, `thegram-cloud`. It routes each request to a command of the connector's one tool, `vault_drive`: find, count and cite stored facts, read an uploaded file by its content, and save notes, documents and records only when you ask. The existing connection settings are unchanged and no additional access or sign-in is required. All of the skill's guidance is in its own `SKILL.md`, including how to type each fact as a record; it takes a write's receipt as what was stored. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
 
 ## Add and connect
 
@@ -22,7 +22,7 @@ The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/the
 
 ## Storage and access
 
-Thegram vaults are visible only when allowed by the current connection. Use the exact refs the tools return; reuse the established document instead of inventing a path, copying between mounts or redirecting a failed save. Local-only folders are not visible to the cloud server.
+Thegram vaults are visible only when allowed by the current connection. Use the exact paths the drive shows; reuse the established document instead of inventing a path, copying between mounts or redirecting a failed save. Local-only folders are not visible to the cloud server.
 
 Claude starts with your shared permissions, which allow every vault you have, new ones included, until you narrow them. It never does more than your own role, your organization and the document's owner allow. Manage grants and disconnect Claude in **Settings > Connect AI** at https://vault.thegram.one/settings/ai-connect. A writable connection still requires your authorization before saving.
 
