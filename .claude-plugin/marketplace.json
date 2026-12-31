@@ -8,7 +8,7 @@
 		{
 			"name": "thegram-cloud",
 			"source": "./",
-			"version": "5.21.0",
+			"version": "5.21.1",
 			"description": "Query, read and cite company knowledge in Thegram through one tool and save typed records with history when you ask, over https://vault.thegram.one/mcp. The bundled skill routes each request to the right command."
 		}
 	]

@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.21.1 — 2026-12-31
+
+- GramHub is gone: the plugin no longer names its data as something Claude can read. No other change.
+
 ## 5.21.0 — 2026-12-31
 
 - Thegram has one tool now, `vault_drive`: the vaults as a drive, used with commands such as `ls`, `cat`, `search` and `cat > file`. The bundled skill routes each request to a command instead of the old tools. A document is read by its sections. An uploaded Word, Excel or PDF file can be changed as it is, and a file of any other kind but video can be kept and fetched. The Thegram CLI and the plugins for Claude, ChatGPT and Gemini have one version from here on. No changes to plugin identity, endpoint, permissions or sign-in.
