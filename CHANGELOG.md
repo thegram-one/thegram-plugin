@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.22.0 — 2027-01-01
+
+- The drive is two tools now: `drive_read` takes the commands that look (`ls`, `cat`, `search`, `records` and more), changes nothing and is marked read-only, and `drive_write` takes those that change (`cat > file`, `sed -i`, `set`, `note`, `rm` and more). The commands and the paths are the same. A call holds commands of one tool. `vault_drive` is in no list any more; the server still answers an app that knows it. The bundled skill and the README say so. No changes to plugin identity, endpoint, permissions or credentials.
+
 ## 5.21.1 — 2026-12-31
 
 - GramHub is gone: the plugin no longer names its data as something Claude can read. No other change.
