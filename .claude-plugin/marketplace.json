@@ -3,13 +3,13 @@
 	"owner": {
 		"name": "thegram-one"
 	},
-	"description": "The AI knowledge base for enterprise AX: Claude queries, reads and cites linked goals, decisions and sources in Thegram, and saves typed records only when you ask.",
+	"description": "Thegram is a shared drive of knowledge for you and your teams. Claude finds, reads and cites what is in it, and saves only what you ask it to save.",
 	"plugins": [
 		{
 			"name": "thegram-cloud",
 			"source": "./",
-			"version": "5.22.0",
-			"description": "Query, read and cite company knowledge in Thegram through one tool and save typed records with history when you ask, over https://vault.thegram.one/mcp. The bundled skill routes each request to the right command."
+			"version": "5.23.0",
+			"description": "Find, read and cite documents, decisions, requirements, failures, events, skills and files in Thegram, and save what you ask for, over https://vault.thegram.one/mcp. The bundled skill says which command does what."
 		}
 	]
 }

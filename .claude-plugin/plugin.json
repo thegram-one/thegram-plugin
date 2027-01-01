@@ -1,8 +1,8 @@
 {
   "name": "thegram-cloud",
   "displayName": "Thegram",
-  "version": "5.22.0",
-  "description": "Give Claude your company's knowledge base. Query, read and cite linked goals, decisions, requirements, evidence and sources in Thegram vaults, with every change kept as history. Claude saves typed records only when you ask.",
+  "version": "5.23.0",
+  "description": "Thegram is a shared drive of knowledge for you and your teams: documents and the decisions, requirements, failures and events recorded in them, skills, and files of any kind but video. Every change is kept as history, and an answer names the document it rests on. Claude saves only what you ask it to save.",
   "author": {
     "name": "Roy Kim"
   },
@@ -16,18 +16,18 @@
   "license": "Apache-2.0",
   "keywords": [
     "thegram",
-    "knowledge-base",
-    "enterprise",
-    "ai-transformation",
-    "ax",
+    "shared-drive",
+    "knowledge",
+    "documents",
     "decisions",
     "requirements",
+    "failures",
+    "events",
+    "skills",
+    "files",
     "records",
     "sources",
     "history",
-    "memory",
-    "tasks",
-    "risks",
     "mcp"
   ]
 }

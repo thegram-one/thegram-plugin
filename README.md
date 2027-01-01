@@ -1,8 +1,12 @@
 # Thegram Cloud for Claude
 
-Thegram is the AI knowledge base for enterprise AX: it turns scattered documents and decisions into linked goals, decisions, requirements, evidence and sources that people and Claude read as one record, with every change kept as history. This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision, list a project's open risks, count records exactly, or remember something you tell it. When you ask, the skill finds what you saved earlier, cites the records it relied on, and writes only what you ask it to save.
+Thegram is a shared drive of knowledge for you and your teams: documents and the decisions, requirements, failures and events recorded in them, skills, and files of any kind but video. Every change is kept as history, and an answer names the document it rests on.
 
-Version 5.22.0 bundles one skill, `thegram-cloud`. It routes each request to a command of one of the connector's two tools, `drive_read`, which looks and changes nothing, and `drive_write`, which changes: find, count and cite stored facts, read an uploaded file by its content, and save notes, documents and records only when you ask. The existing connection settings are unchanged and no additional access or sign-in is required. All of the skill's guidance is in its own `SKILL.md`, including how to type each fact as a record; it takes a write's receipt as what was stored. When you ask, the server registers your own to-do or appointment ("add a to-do: send the invoice by Friday", "put the dentist on my schedule for Tuesday 3pm"): it is filed as a task you own or an event at its time, and your Thegram home and schedule show it.
+This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision and its reason, list the requirements of a project, read an uploaded file, or save something you tell it. Claude names the documents it relied on, and writes only what you ask it to save.
+
+Version 5.23.0 bundles one skill, `thegram-cloud`. It says which command of the connector's two tools does what you asked: `drive_read` looks and changes nothing, and `drive_write` changes. Everything the skill needs is in its own `SKILL.md`, including how a record is written and typed. A record is knowledge unless it is a decision, a requirement, a failure or an event, and a fact taken from a file links to its source. Ask Claude to keep an appointment ("put the dentist on my schedule for Tuesday 3pm"), and it is stored as an event at its time. The connection settings are unchanged, and no additional access or sign-in is required.
+
+The skills in Thegram are the ones you chose to have: your own, and a shared one you added on the web. Claude follows one only when it fits what you asked for.
 
 ## Add and connect
 
@@ -18,13 +22,13 @@ brew update && brew install thegram-one/tap/thegram && thegram setup
 
 Without Homebrew: `npx -y thegram@latest`. Without either: `curl -fsSL https://ota.thegram.one/cli/install.sh | sh`. If you installed this plugin in Claude Code earlier, mark Claude Code in the list and the program replaces it. Details: https://docs.thegram.one/guides/local-setup/.
 
-The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Describe your task normally to let Claude select it instead. The plugin uses only remote MCP and OAuth, so it does not need a local app or server.
+The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Or ask in your own words, and Claude selects it. The plugin uses only remote MCP and OAuth, so it does not need a local app or server.
 
 ## Storage and access
 
 Thegram vaults are visible only when allowed by the current connection. Use the exact paths the drive shows; reuse the established document instead of inventing a path, copying between mounts or redirecting a failed save. Local-only folders are not visible to the cloud server.
 
-Claude starts with your shared permissions, which allow every vault you have, new ones included, until you narrow them. It never does more than your own role, your organization and the document's owner allow. Manage grants and disconnect Claude in **Settings > Connect AI** at https://vault.thegram.one/settings/ai-connect. A writable connection still requires your authorization before saving.
+Claude starts with your shared permissions, which allow every vault you have, new ones included, until you narrow them. It never does more than your own role, your organization and the document's owner allow. Manage grants and disconnect Claude in **Settings > AI connections** at https://vault.thegram.one/settings/ai-connect. A writable connection still requires your authorization before saving.
 
 `AGENT_SCOPE_DENIED` is a tool error, not an empty result or a successful save. Claude stops the denied operation, explains the blocked scope and gives the settings URL; it does not retry unchanged, switch credentials or destinations, or claim success.
 

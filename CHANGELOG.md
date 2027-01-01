@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.23.0 — 2027-01-01
+
+- The descriptions, the README and the skill describe Thegram as what it is, a shared drive of knowledge for you and your teams: documents and the decisions, requirements, failures and events recorded in them, skills, and files of any kind but video.
+- The bundled skill is shorter and still holds everything it needs in its one file. It names the command for each request, the form of a record (knowledge by default; decision, requirement, failure or event) and the form of a page. It no longer teaches records for tasks and the work around them.
+- The skills in `/skills` are the ones you chose to have: your own, and a shared one you added on the web. Claude follows one only when it fits what you asked for.
+- No changes to plugin identity, endpoint, permissions or sign-in.
+
 ## 5.22.0 — 2027-01-01
 
 - The drive is two tools now: `drive_read` takes the commands that look (`ls`, `cat`, `search`, `records` and more), changes nothing and is marked read-only, and `drive_write` takes those that change (`cat > file`, `sed -i`, `set`, `note`, `rm` and more). The commands and the paths are the same. A call holds commands of one tool. `vault_drive` is in no list any more; the server still answers an app that knows it. The bundled skill and the README say so. No changes to plugin identity, endpoint, permissions or credentials.
