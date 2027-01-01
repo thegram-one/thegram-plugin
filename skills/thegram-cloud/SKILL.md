@@ -5,7 +5,7 @@ description: Load only when person asks to find, read, save, change, organize or
 
 # Thegram
 
-Shared drive of knowledge of person and their teams: documents and records in them, skills, files of any kind but video. Two tools of Thegram connector, each with command line: `drive_read` looks, changes nothing; `drive_write` changes.
+Shared drive of knowledge of person and their teams: documents and records in them, skills, files of any kind but video. Three tools of Thegram connector, each with command line: `vault_read` looks, changes nothing; `vault_add` adds, writes over nothing; `vault_change` changes or removes what is there. Each command is of one of them alone.
 
 - Use only for what person asked. Do not search, save or change anything they did not ask for.
 - Save only what person asked to save. Never a secret. Delete only what they named.
@@ -28,7 +28,7 @@ Paths: `/<vault>/<folder>/<document>.md`. Quote names with spaces.
 | keep an appointment | `note --event --at=<time> <words>` |
 | make a document | `cat > <file>` |
 | add a record | `cat > <file>#<id>` |
-| change a document | `sed -i 's/old/new/' <file>`, `patch <file>`, `set <file>#<id> <field>=<value>`; section you read: `cat > <file>§<heading>` |
+| change a document | `sed -i 's/old/new/' <file>`, `patch <file>`, `set <file>#<id> <field>=<value>`; whole new text of a section you read: `patch <file>§<heading>` |
 | move, delete, take back a change | `mv`, `rm` (one, to trash), `undo` |
 | read or write comments | `comments <place>`, `comment <file>#<id> <words>` |
 | read uploaded file (Word, Excel, PowerPoint, PDF, Hancom) | `search` its name and words asked about; `Report.docx.md` holds its text, by sections |
