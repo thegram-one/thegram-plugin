@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.24.1 — 2027-01-01
+
+- The commands in the skill that send and fetch a file spell out the address they go to, https://vault.thegram.one/v1/public/files/, and take only the end of it from the server's answer.
+- Only the Claude plugin has this version; the CLI and the other plugins stay at 5.24.0. No changes to plugin identity, endpoint, permissions or sign-in.
+
 ## 5.24.0 — 2027-01-01
 
 - The drive is three tools now: `vault_read` looks and changes nothing (`ls`, `cat`, `search`, `records` and more), `vault_add` adds and never writes over what is there (`cat > file`, `note`, `comment`, `upload`), and `vault_change` changes or removes what is there (`sed -i`, `patch`, `set`, `mv`, `rm`, `undo`, `edit`). Each command is of one tool, and a call holds commands of one tool. `drive_read` and `drive_write` are gone: a conversation that was open before the change starts anew, or connects again.
