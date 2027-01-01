@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.23.1 — 2027-01-01
+
+- For the Claude directory policy: the skill writes the commands that send and fetch a file itself, and takes only the ticket and the address from the server's answer. It sends only a file you name, and fetches into your Downloads folder. Before, it told Claude to run the command the server answered.
+- The README points to the install guide of the Thegram program instead of showing its commands.
+- Only the Claude plugin has this version; the CLI and the other plugins stay at 5.23.0. No changes to plugin identity, endpoint, permissions or sign-in.
+
 ## 5.23.0 — 2027-01-01
 
 - The descriptions, the README and the skill describe Thegram as what it is, a shared drive of knowledge for you and your teams: documents and the decisions, requirements, failures and events recorded in them, skills, and files of any kind but video.

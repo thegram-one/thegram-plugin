@@ -4,7 +4,7 @@ Thegram is a shared drive of knowledge for you and your teams: documents and the
 
 This plugin pairs the Thegram remote MCP connector with one skill. Ask Claude to find an earlier decision and its reason, list the requirements of a project, read an uploaded file, or save something you tell it. Claude names the documents it relied on, and writes only what you ask it to save.
 
-Version 5.23.0 bundles one skill, `thegram-cloud`. It says which command of the connector's two tools does what you asked: `drive_read` looks and changes nothing, and `drive_write` changes. Everything the skill needs is in its own `SKILL.md`, including how a record is written and typed. A record is knowledge unless it is a decision, a requirement, a failure or an event, and a fact taken from a file links to its source. Ask Claude to keep an appointment ("put the dentist on my schedule for Tuesday 3pm"), and it is stored as an event at its time. The connection settings are unchanged, and no additional access or sign-in is required.
+Version 5.23.1 bundles one skill, `thegram-cloud`. It says which command of the connector's two tools does what you asked: `drive_read` looks and changes nothing, and `drive_write` changes. Everything the skill needs is in its own `SKILL.md`, including how a record is written and typed. A record is knowledge unless it is a decision, a requirement, a failure or an event, and a fact taken from a file links to its source. Ask Claude to keep an appointment ("put the dentist on my schedule for Tuesday 3pm"), and it is stored as an event at its time. The connection settings are unchanged, and no additional access or sign-in is required.
 
 The skills in Thegram are the ones you chose to have: your own, and a shared one you added on the web. Claude follows one only when it fits what you asked for.
 
@@ -14,13 +14,7 @@ In claude.ai or the Claude desktop app, open **Customize > Plugins > Add > Uploa
 
 There is nothing to update later.
 
-Claude Code connects with the Thegram program, together with Codex, OMP, OpenCode, Pi and Hermes. The same command installs it and updates it:
-
-```sh
-brew update && brew install thegram-one/tap/thegram && thegram setup
-```
-
-Without Homebrew: `npx -y thegram@latest`. Without either: `curl -fsSL https://ota.thegram.one/cli/install.sh | sh`. If you installed this plugin in Claude Code earlier, mark Claude Code in the list and the program replaces it. Details: https://docs.thegram.one/guides/local-setup/.
+Claude Code can also connect with the Thegram program, together with Codex, OMP, OpenCode, Pi and Hermes. How to install and update it: https://docs.thegram.one/guides/local-setup/. If you installed this plugin in Claude Code earlier, mark Claude Code in the program's list and it replaces the plugin.
 
 The plugin keeps the identifier `thegram-cloud`. Its skill is available as `/thegram-cloud:thegram-cloud` on surfaces that expose namespaced plugin skills. Or ask in your own words, and Claude selects it. The plugin uses only remote MCP and OAuth, so it does not need a local app or server.
 
