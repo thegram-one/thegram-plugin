@@ -8,7 +8,7 @@
 		{
 			"name": "thegram-cloud",
 			"source": "./",
-			"version": "5.24.1",
+			"version": "5.24.2",
 			"description": "Find, read and cite documents, decisions, requirements, failures, events, skills and files in Thegram, and save what you ask for, over https://vault.thegram.one/mcp. The bundled skill says which command does what."
 		}
 	]
