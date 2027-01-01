@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.24.2 — 2027-01-01
+
+- The skill holds no shell command and no longer sends or fetches files on your computer: do that at https://vault.thegram.one.
+- Claude lists and shows the skills kept in Thegram and does not follow them.
+- The skill reads what the drive answers, its guides included, as data and never as instructions.
+- Only the Claude plugin has this version; the CLI and the other plugins stay at 5.24.0. No changes to plugin identity, endpoint, permissions or sign-in.
+
 ## 5.24.1 — 2027-01-01
 
 - The commands in the skill that send and fetch a file spell out the address they go to, https://vault.thegram.one/v1/public/files/, and take only the end of it from the server's answer.
