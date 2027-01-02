@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.24.3 — 2027-01-02
+
+- No change of its own; it keeps the one version it shares with the CLI and the other plugins.
+
 ## 5.24.2 — 2027-01-01
 
 - The skill holds no shell command and no longer sends or fetches files on your computer: do that at https://vault.thegram.one.
